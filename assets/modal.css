@@ -1,0 +1,71 @@
+.aim-modal {
+  display: none;
+  position: fixed;
+  z-index: 99999;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+#aim-close {
+  max-width: 100px;
+}
+.aim-modal-content {
+  background: #fff;
+  max-width: 800px;
+  margin: 10% auto;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  height: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.modal-element {
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+/* Toggle styles for settings page */
+body.settings_page_admin-info-modal .aim-toggle {
+  display: inline-block;
+  vertical-align: middle;
+}
+body.settings_page_admin-info-modal .aim-toggle input {
+  display: none;
+}
+body.settings_page_admin-info-modal .aim-slider {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+  background: #ccc;
+  border-radius: 26px;
+  transition: background 0.2s;
+  vertical-align: middle;
+}
+body.settings_page_admin-info-modal .aim-slider:before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 22px;
+  height: 22px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+body.settings_page_admin-info-modal .aim-toggle input:checked + .aim-slider {
+  background: #21759b;
+}
+body.settings_page_admin-info-modal
+  .aim-toggle
+  input:checked
+  + .aim-slider:before {
+  transform: translateX(22px);
+}
+
+/* Remove extra top spacing on plugin settings page */
+body.settings_page_admin-info-modal .wrap {
+  margin-top: 0;
+  padding-top: 0;
+}
